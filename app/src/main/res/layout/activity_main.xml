@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Nama -->
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Nama"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- NIK -->
+        <EditText
+            android:id="@+id/etNIK"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="NIK"
+            app:layout_constraintTop_toBottomOf="@id/etNama"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Kabupaten -->
+        <EditText
+            android:id="@+id/etKabupaten"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Kabupaten"
+            app:layout_constraintTop_toBottomOf="@id/etNIK"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Kecamatan -->
+        <EditText
+            android:id="@+id/etKecamatan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Kecamatan"
+            app:layout_constraintTop_toBottomOf="@id/etKabupaten"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Desa -->
+        <EditText
+            android:id="@+id/etDesa"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Desa"
+            app:layout_constraintTop_toBottomOf="@id/etKecamatan"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- RT dan RW -->
+        <EditText
+            android:id="@+id/etRT"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="RT"
+            app:layout_constraintTop_toBottomOf="@id/etDesa"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etRW"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="RW"
+            app:layout_constraintTop_toBottomOf="@id/etRT"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Jenis Kelamin -->
+        <RadioGroup
+            android:id="@+id/rgGender"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/etRW"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rbLaki"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Laki-Laki" />
+
+            <RadioButton
+                android:id="@+id/rbPerempuan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Perempuan" />
+        </RadioGroup>
+
+        <!-- Status Pernikahan -->
+        <Spinner
+            android:id="@+id/spinnerStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/rgGender"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Tombol Simpan -->
+        <Button
+            android:id="@+id/btnSimpan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Simpan"
+            android:backgroundTint="@color/hijau"
+            app:layout_constraintTop_toBottomOf="@id/spinnerStatus"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp" />
+
+        <!-- Tombol Reset -->
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:backgroundTint="@color/merah"
+            app:layout_constraintTop_toBottomOf="@id/btnSimpan"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="8dp" />
+
+        <!-- Daftar Data -->
+        <TextView
+            android:id="@+id/tvDaftar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Belum ada data warga."
+            app:layout_constraintTop_toBottomOf="@id/btnReset"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            android:padding="8dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
